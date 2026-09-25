@@ -1,7 +1,7 @@
 # 1322-benchmark
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
-![CI](https://github.com/SisoSol/1322-benchmark/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/1322monitors/1322-benchmark/actions/workflows/ci.yml/badge.svg)
 ![Node.js >=18](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)
 ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
 
@@ -95,7 +95,7 @@ finding out the hard way.
 Requires Node.js 18 or newer.
 
 ```bash
-git clone https://github.com/SisoSol/1322-benchmark.git
+git clone https://github.com/1322monitors/1322-benchmark.git
 cd 1322-benchmark
 npm install
 npm run build
@@ -403,8 +403,8 @@ CI runs the same checks (plus `--help` smoke tests) on Node 18 and 22.
 
 ## Related
 
-- [1322-signal-observatory](https://github.com/SisoSol/1322-signal-observatory) - the operating profiles 1322 publishes, which this tool lets you check
-- [1322-client](https://github.com/SisoSol/1322-client) - TypeScript/JavaScript client for the 1322 feeds
+- [1322-signal-observatory](https://github.com/1322monitors/1322-signal-observatory) - the operating profiles 1322 publishes, which this tool lets you check
+- [1322-client](https://github.com/1322monitors/1322-client) - TypeScript/JavaScript client for the 1322 feeds
 
 ## License
 

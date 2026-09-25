@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Vendor-neutral CLI for measuring real-time detection latency of WebSocket social/crypto data feeds. Ships a 1322 (X/Twitter) adapter plus a generic adapter for any JSON WebSocket stream.",
   "license": "MIT",
-  "author": "SisoSol",
+  "author": "1322",
   "type": "commonjs",
   "bin": {
     "1322-benchmark": "dist/cli.js"
@@ -44,7 +44,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/SisoSol/1322-benchmark.git"
+    "url": "https://github.com/1322monitors/1322-benchmark.git"
   },
   "keywords": [
     "benchmark",
