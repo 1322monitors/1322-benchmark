@@ -82,6 +82,12 @@ it. Cross-checked against 1322's own published API docs
 | News | `publish_time` | Carries `_sent_time`, documented as a *dispatch* timestamp ("when 1322 dispatched the article") — adjacent to, but not documented as identical to, a detection timestamp. |
 | YouTube | Not present | The documented upload/upgrade/deletion payloads carry no timestamp field of any kind. |
 
+**Clock note for Truth Social and Instagram.** On these two platforms the
+post's own timestamp can run ahead of the moment the post actually goes
+public, so 1322 clocks both sources from public availability. A delta
+computed from the platform's post time includes that gap: say which clock
+you used when you report a number (checklist item 1).
+
 This repository only ships a coded adapter for X/Twitter (see
 [What this is not](#what-this-is-not) for why we didn't build and run
 the others ourselves). The table above exists so that if you use the
@@ -403,7 +409,7 @@ CI runs the same checks (plus `--help` smoke tests) on Node 18 and 22.
 
 ## Related
 
-- [1322-signal-observatory](https://github.com/1322monitors/1322-signal-observatory) - the operating profiles 1322 publishes, which this tool lets you check
+- [1322-signal-observatory](https://github.com/1322monitors/1322-signal-observatory) - the delivery figures 1322 publishes, as JSON and CSV, which this tool lets you check
 - [1322-client](https://github.com/1322monitors/1322-client) - TypeScript/JavaScript client for the 1322 feeds
 
 ## License
